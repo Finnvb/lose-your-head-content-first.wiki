@@ -8,16 +8,16 @@ Om de document outline te bepalen heb ik gekeken naar alle content dat voorkomt 
 
 ### Home
 
-**h1** - title
-**h2** - subtitle
+**h1** - title<br>
+**h2** - subtitle<br>
 **button** - link
 
 ### Timeline/discover
 
-**h1** - title
-**h2** - storyTitle
-**img** - image
-**p** - content
+**h1** - title<br>
+**h2** - storyTitle<br>
+**img** - image<br>
+**p** - content<br>
 **button** - link
 
 ### Story
