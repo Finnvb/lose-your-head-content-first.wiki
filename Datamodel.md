@@ -1,0 +1,1 @@
+Hieronder vind je een ERD die ik heb gemaakt voor de Ilojo Bar.
