@@ -22,8 +22,8 @@ Om de document outline te bepalen heb ik gekeken naar alle content dat voorkomt 
 
 ### Story
 
-**h1** - title
-**h2** - storyTitle
-**img** - image
+**h1** - title<br>
+**h2** - storyTitle<br>
+**img** - image<br>
 **p** - content
 
