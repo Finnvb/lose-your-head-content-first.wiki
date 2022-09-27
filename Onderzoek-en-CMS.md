@@ -1,0 +1,5 @@
+Nadat ik de verschillende prototypes voor de Ilojo bar heb gezien gemaakt door CMD studenten, ben ik tot de conclusie gekomen dat de website bestaat uit een home-, discover en storypagina. De homepagina is het eerste wat je te zien krijgt als gebruiker. Hier wordt duidelijk gemaakt wat je kunt doen op de website en wordt je geleidt naar een overzichtspagina. De discoverpagina is een soort van overzichtpagina voor alle stories waar je op kunt klikken. Elke story verteld een apart verhaal en bevat images en tekst als content. 
+
+## CMS
+
+Na mijn onderzoek zag ik wat er in het CMS moest worden geplaatst. Om hierachter te komen heb ik gekeken naar bepaald content dat vaker voorkomt op meerdere pagina's. De titel (Ijolo Bar) en subtitel komt vaak voor op verschillende pagina's. Verder natuurlijk de stories die vaker voorkomen met als content: tekst, images, datum en buttons.
