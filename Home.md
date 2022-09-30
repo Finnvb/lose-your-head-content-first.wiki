@@ -1,3 +1,3 @@
 Welcome to the lose-your-head-content-first wiki!
 
-Dit is mijn content-analyse van Ilojo Bar.
+Dit is mijn contentanalyse van Ilojo Bar.
